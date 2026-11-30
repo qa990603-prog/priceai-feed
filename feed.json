@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "merchant": {
+    "name": "小黑Ai"
+  },
+  "items": [
+    {
+      "id": "ylljm7",
+      "title": "【源头自营·29号新开】Plus独享成品号｜codex 日抛｜首登质保1H｜已接马｜账号+密码+2FA",
+      "price": 13.39,
+      "currency": "CNY",
+      "stockState": "in_stock",
+      "url": "https://wzyp.cn/item/ylljm7",
+      "description": "店铺标价13元；结算价含0.39元手续费。已接码；下单后1小时内完成首次登录。"
+    },
+    {
+      "id": "wumabf",
+      "title": "【源头自营·周限制】Plus独享成品号｜codex 周限制｜首登质保1H｜已接马｜账号+密码+2FA",
+      "price": 23.69,
+      "currency": "CNY",
+      "stockState": "in_stock",
+      "url": "https://wzyp.cn/item/wumabf",
+      "description": "店铺标价23元；结算价含0.69元手续费。已接码；下单后1小时内完成首次登录。"
+    },
+    {
+      "id": "i9wg3w",
+      "title": "【源头自营·29号新开】Plus独享成品号｜codex 日抛｜首登质保1H｜未接马｜账号+密码+2FA｜",
+      "price": 12.36,
+      "currency": "CNY",
+      "stockState": "in_stock",
+      "url": "https://wzyp.cn/item/i9wg3w",
+      "description": "店铺标价12元；结算价含0.36元手续费。未接码；下单后1小时内完成首次登录。"
+    }
+  ]
+}
